@@ -1,32 +1,65 @@
-# React + TypeScript + Vite
+# EmpDash - Premium Employee Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+EmpDash is a state-of-the-art, interactive Employee Dashboard application built for modern HR teams. It features a stunning, premium UI with deep Framer Motion animations, a flawless Dark/Light mode, and an integrated AI Chat Assistant. 
 
-Currently, two official plugins are available:
+This project was built as a frontend assignment to demonstrate highly advanced UI/UX capabilities, state management, and responsive design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
 
-## React Compiler
+- **Premium Gen-Z Aesthetic:** Uses ultra-modern UI concepts including glassmorphism, dynamic gradients, fluid micro-interactions, and meticulously balanced typography.
+- **Flawless Dark Mode:** Fully integrated and polished Dark/Light theme switching that respects system preferences while offering a beautiful customized palette for both modes.
+- **Interactive Dashboard:** Beautifully animated overview widgets and Recharts integrations (Area & Bar charts) for data visualization.
+- **Leave Management System:** A beautifully designed Apple-inspired modal for requesting time off, along with a tracking table for historical leave statuses.
+- **Team Directory:** Browse team members with dynamic Framer Motion list animations and custom-built, accessible dropdown filters.
+- **Company Announcements:** A Pinterest-style masonry grid for company news, featuring full-bleed images, deep modal expansions, and an integrated "AI Key Takeaways" generator.
+- **HR AI Assistant:** A globally accessible, floating AI Chat widget featuring typing indicators, intelligent mock-responses, and pulsing micro-animations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology Stack
 
-## Expanding the Oxlint configuration
+- **Framework:** React 18
+- **Build Tool:** Vite 5
+- **Styling:** Tailwind CSS v4 (with custom `@theme` variables for deep CSS variable integration)
+- **Animations:** Framer Motion
+- **State Management:** Zustand (for globally managing Theme, Leaves, Announcements, and Directory data)
+- **Icons:** Lucide React
+- **Data Visualization:** Recharts
+- **Date Utility:** date-fns
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Getting Started
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) (v18+) and npm installed.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <your-repo-url>
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd "RPS assignment"
+   ```
+
+3. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+5. Open your browser and visit:
+   `http://localhost:5173`
+
+## Design Highlights
+
+- **Animation-Driven:** Nearly every interaction is backed by Framer Motion's physics-based spring animations to give it a "buttery smooth" feel.
+- **Tailwind v4 Optimized:** Taking full advantage of Tailwind v4's new engine with explicit `@theme` CSS variable mapping.
+- **Responsive:** Fluidly scales down to mobile viewports while maintaining visual hierarchy.
+
+## Author
+**Samay** - Frontend Developer
