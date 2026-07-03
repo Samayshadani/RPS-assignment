@@ -34,7 +34,7 @@ Make sure you have [Node.js](https://nodejs.org/) (v18+) and npm installed.
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Samayshadani/RPS-assignment
    ```
 
 2. Navigate to the project directory:
